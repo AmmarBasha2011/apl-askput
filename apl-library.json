@@ -1,0 +1,20 @@
+{
+  "name": "askput",
+  "package": "askput",
+  "version": "1.0.0",
+  "title": "مكتبة askput للغة APL",
+  "description": "مكتبة askput للغة APL. كلمات عربية للغة APL تلف حزمة askput.",
+  "entry": "askput_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "askput"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "askput"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-askput"
+}
